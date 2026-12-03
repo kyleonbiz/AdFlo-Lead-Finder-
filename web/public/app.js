@@ -154,7 +154,7 @@ function App() {
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12 text-white fade-in">
-          <h1 className="text-5xl font-bold mb-4">🔍 Aurum Ventura Lead Finder</h1>
+          <h1 className="text-5xl font-bold mb-4">🔍 AdFlo Lead Finder</h1>
           <p className="text-xl opacity-90">Find local businesses by industry and location</p>
         </div>
 

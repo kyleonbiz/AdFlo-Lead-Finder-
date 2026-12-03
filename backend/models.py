@@ -1,5 +1,5 @@
 """
-Database models for Aurum Ventura Lead Finder
+Database models for AdFlo Lead Finder
 """
 
 from database import db

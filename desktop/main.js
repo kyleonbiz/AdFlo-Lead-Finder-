@@ -78,7 +78,7 @@ const template = [
     label: 'Help',
     submenu: [
       {
-        label: 'About Aurum Ventura Lead Finder',
+        label: 'About AdFlo Lead Finder',
         click: () => {
           // Could open an about window
         }
