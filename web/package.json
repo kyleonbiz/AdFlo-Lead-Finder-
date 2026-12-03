@@ -1,7 +1,7 @@
 {
-  "name": "aurum-ventura-web",
+  "name": "adflo-web",
   "version": "1.0.0",
-  "description": "Aurum Ventura Lead Finder - Web Frontend",
+  "description": "AdFlo Lead Finder - Web Frontend",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",

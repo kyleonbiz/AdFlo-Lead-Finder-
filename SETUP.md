@@ -1,4 +1,4 @@
-# Aurum Ventura Lead Finder - Setup Guide
+# AdFlo Lead Finder - Setup Guide
 
 Complete setup instructions for running the backend, web frontend, and desktop application.
 
@@ -11,7 +11,7 @@ Complete setup instructions for running the backend, web frontend, and desktop a
 ## Project Structure
 
 ```
-aurum-ventura-lead-finder/
+adflo-lead-finder/
 ├── backend/           # Flask API
 ├── web/              # React web app
 ├── desktop/          # Electron desktop app
@@ -130,7 +130,7 @@ python seed_data.py
 ### Reset Database
 ```bash
 cd backend
-rm aurum_ventures.db  # Delete the database file
+rm adflo.db  # Delete the database file
 python seed_data.py   # Reseed with sample data
 ```
 
@@ -144,7 +144,7 @@ Create a `.env` file in the `backend/` directory:
 FLASK_ENV=development
 FLASK_DEBUG=True
 SECRET_KEY=your-secret-key-here
-DATABASE_URL=sqlite:///aurum_ventures.db
+DATABASE_URL=sqlite:///adflo.db
 PORT=5000
 CORS_ORIGINS=http://localhost:3000,http://localhost:8080
 LOG_LEVEL=INFO
@@ -219,7 +219,7 @@ npm run dist
 - Check Electron console for errors: `npm start` (dev mode shows console)
 
 ### Database errors
-- Delete database: `rm backend/aurum_ventures.db`
+- Delete database: `rm backend/adflo.db`
 - Reinitialize: `cd backend && python seed_data.py`
 
 ## Sample Data
@@ -251,4 +251,4 @@ For issues or questions:
 
 ## License
 
-Proprietary - Aurum Ventura
+Proprietary - AdFlo

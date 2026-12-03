@@ -1,5 +1,5 @@
 """
-Aurum Ventura Lead Finder - Backend API
+AdFlo Lead Finder - Backend API
 Business discovery and lead generation service
 """
 
@@ -15,7 +15,7 @@ load_dotenv()
 
 # Initialize Flask app
 app = Flask(__name__)
-app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL', 'sqlite:///aurum_ventures.db')
+app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL', 'sqlite:///adflo.db')
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 app.config['JSON_SORT_KEYS'] = False
 
@@ -51,7 +51,7 @@ def health_check():
     """Health check endpoint"""
     return jsonify({
         'status': 'healthy',
-        'service': 'aurum-ventura-lead-finder'
+        'service': 'adflo-lead-finder'
     }), 200
 
 
@@ -88,7 +88,7 @@ if __name__ == '__main__':
         # Create tables if they don't exist
         db.create_all()
         logger.info('Database initialized')
-        logger.info('Starting Aurum Ventura Lead Finder')
+        logger.info('Starting AdFlo Lead Finder')
 
     app.run(
         host='0.0.0.0',

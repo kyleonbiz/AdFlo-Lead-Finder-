@@ -1,7 +1,7 @@
 {
-  "name": "aurum-ventura-desktop",
+  "name": "adflo-desktop",
   "version": "1.0.0",
-  "description": "Aurum Ventura Lead Finder - Desktop Application",
+  "description": "AdFlo Lead Finder - Desktop Application",
   "main": "main.js",
   "homepage": "./",
   "dependencies": {
@@ -18,8 +18,8 @@
     "dist": "electron-builder"
   },
   "build": {
-    "appId": "com.aurumventura.leadfinder",
-    "productName": "Aurum Ventura Lead Finder",
+    "appId": "com.adflo.leadfinder",
+    "productName": "AdFlo Lead Finder",
     "files": [
       "main.js",
       "preload.js",

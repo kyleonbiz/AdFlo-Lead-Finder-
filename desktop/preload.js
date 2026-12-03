@@ -7,6 +7,6 @@ contextBridge.exposeInMainWorld('electron', {
 });
 
 contextBridge.exposeInMainWorld('app', {
-  name: 'Aurum Ventura Lead Finder',
+  name: 'AdFlo Lead Finder',
   version: '1.0.0'
 });

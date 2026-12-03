@@ -1,4 +1,4 @@
-# Aurum Ventura Lead Finder
+# AdFlo Lead Finder
 
 A simple, powerful desktop and web application for discovering local businesses by industry and location. Export clean, actionable lead lists to CSV or Excel.
 
@@ -13,7 +13,7 @@ A simple, powerful desktop and web application for discovering local businesses 
 ## Project Structure
 
 ```
-aurum-ventura-lead-finder/
+adflo-lead-finder/
 ├── backend/              # Python Flask API
 │   ├── app.py
 │   ├── models.py
@@ -80,7 +80,7 @@ npm start
 
 ## License
 
-Proprietary - Aurum Ventura
+Proprietary - AdFlo
 
 ## Complete Features
 
@@ -316,11 +316,11 @@ Common issues:
 - Backend won't start: Check Python version and port 5000 availability
 - Frontend won't connect: Ensure backend is running on port 5000
 - Desktop won't launch: Build web app first, ensure backend is running
-- Database errors: Delete aurum_ventures.db and run seed_data.py
+- Database errors: Delete adflo.db and run seed_data.py
 
 ## License
 
-Proprietary - Aurum Ventura
+Proprietary - AdFlo
 
 ## Support
 
